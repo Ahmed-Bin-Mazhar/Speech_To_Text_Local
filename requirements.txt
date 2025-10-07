@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydub
+SpeechRecognition
+openai
+whisper
+torch
+vosk
+python-multipart

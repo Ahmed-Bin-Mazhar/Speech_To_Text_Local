@@ -1,0 +1,102 @@
+[
+  {
+    "start": 0.0,
+    "end": 30.0,
+    "text": "a boy or girl tell me about yourself for simple words they can make any one ramble or freeze even people at the top of their game can go blank when they hear those dreaded words so what does that mean does your in"
+  },
+  {
+    "start": 30.0,
+    "end": 60.0,
+    "text": "introduction really make that big of a difference i never thought i did i felt my introduction wasn't nearly as important as my qualifications for example right after i started my business i had the perfect opportunity to shine i was interviewing as an instructor for supply chain institute and i knew i was the ideal candidate i had over twenty years of expertise leading supply chains for one of the world's largest consumer products companies"
+  },
+  {
+    "start": 60.0,
+    "end": 90.0,
+    "text": "as a prep for my interview i don't want there to be any doubts about my qualifications i created an elevator pitch and included a complete list of my accomplishments when i heard tell me about yourself i was ready and i proudly explained everything that i could do when i finished the interviewer said ah instead of talking about yourself it would have been more"
+  },
+  {
+    "start": 90.0,
+    "end": 120.0,
+    "text": "effective if you had explained what you can do for me my interview lasted five minutes she rejected me on the spot based off of one answer that was my wake up call i realize it does it matter how smart you are it doesn't matter how perfect of you are if you can't capture someone's attention after that"
+  },
+  {
+    "start": 120.0,
+    "end": 150.0,
+    "text": "i became laser focus i'm cracking the code and introducing myself a study the science of first impressions i researched viral headlines and what made them so irresistible and then i discovered the secret of introducing myself perfectly in twenty words or less fast forward about six months i'm having coffee with the executive director of a business development program she asked me what do you"
+  },
+  {
+    "start": 150.0,
+    "end": 180.0,
+    "text": "you do i answer her in one sentence i'm a communications consultant and i help people with something to say but struggle to say it she leans in and says three magic words tell me more fifteen minutes later she hires need to give workshops for new entrepreneurs but here's the thing i was the same"
+  },
+  {
+    "start": 180.0,
+    "end": 210.0,
+    "text": "person who blew that interview just six months before but this time i got the job even though i had wave your qualifications and the only thing different between success and failure between that door of opportunity opening or slamming shut in my face was my introduction from that point on a started to see my introduction in a whole new light it wasn't just a way of grabbing some"
+  },
+  {
+    "start": 210.0,
+    "end": 240.0,
+    "text": "one's attention i thought about all those times when i would hear know and my inner critic would tell me that people didn't see me or hear me because i wasn't good enough or smart enough but that was wrong it wasn't me it was my introduction ah right are you ready to introduce yourself in twenty words or less"
+  },
+  {
+    "start": 240.0,
+    "end": 270.0,
+    "text": "i'm going to start with to secrets of getting people to say tell me more secret number one think soundbite not data dump that's because with two days multi tasking attention deficit audiences it's been said you have a better chance of engaging with a goldfish than the person that you're talking to i twenty word introduction is designed to grab someone"
+  },
+  {
+    "start": 270.0,
+    "end": 300.0,
+    "text": "attention and get them to say tell me more secret number to do you remember what that interviewer told me don't talk about yourself instead explain what you can do for them i called the difference between in about me vs and about you introduction and about me introduction sounds like this i'm in a"
+  },
+  {
+    "start": 300.0,
+    "end": 330.0,
+    "text": "award winning best selling author compare that to i help new authors get published faster can you hear the difference when describes me the other describes what i can do for you now that you know the secrets here are five ways to introduce yourself perfectly in twenty words or less i'm going to start with a straightforward about you introduction"
+  },
+  {
+    "start": 330.0,
+    "end": 360.0,
+    "text": "the formula is i help my target audience achieve a benefit the desire for example i help worry job hunters confidently explain why they're the ideal candidate to hire now here's a tip about your benefit of benefit answers your listeners question how will my life be different for the second framework let's go beyond offering a benefit"
+  },
+  {
+    "start": 360.0,
+    "end": 390.0,
+    "text": "let's promise a breakthrough the formula is the same as the benefit one but you're going to and the word without i help my target audience achieve a benefit they desire without negative consequence i help establish friends in competitive markets rapidly reach new audiences with out increasing marketing spend the word with out"
+  },
+  {
+    "start": 390.0,
+    "end": 420.0,
+    "text": "is so powerful because that's how you explain what makes you unique for the last three frameworks here's what to say if you don't want to focus on your career for example your mission driven or you're on a career pivot maybe you're a student and you don't have a lot of work experience in this case you can use your passion your mission or your strength"
+  },
+  {
+    "start": 420.0,
+    "end": 450.0,
+    "text": "i'll start with your passion i am passionate about something i value to achieve something my target audience values i'm passionate about helping people in need and creating opportunities that change lives next instead of your passion you can use your strength i'm known for my strength to achieve something my target audience values"
+  },
+  {
+    "start": 450.0,
+    "end": 480.0,
+    "text": "i'm known for my critical thinking and turning information into actionable insights last you can use your mission i'm on a mission to to achieve something my target audience values i'm on a mission to bridge the healthcare divide and make a lasting difference for vulnerable communities and that's how you use your passion"
+  },
+  {
+    "start": 480.0,
+    "end": 510.0,
+    "text": "your mission or your strength now that you've seen the five introductions your next step try them out don't be surprised if you find yourself using more than one that's because different audiences value different things so what works for one may not work for another but that's okay you'll see there are multiple ways of getting people to say tell me more"
+  },
+  {
+    "start": 510.0,
+    "end": 540.0,
+    "text": "i'll close with this thought have doors been closed in your face do you struggle to be seen and heard does your inner critic tell you you're not good enough or smart enough or that you're an imposter and something is way above your pay grade before you buy into your inner critics narrative let me challenge"
+  },
+  {
+    "start": 540.0,
+    "end": 570.0,
+    "text": "you what if what if that voice inside your head is wrong what if you are good enough and smart enough what if the best way to describe you is impressive not imposter and what if the only thing between you and been seen heard and recognized as you're in"
+  },
+  {
+    "start": 570.0,
+    "end": 600.0,
+    "text": "introduction in twenty words"
+  }
+]

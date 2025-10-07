@@ -1,0 +1,102 @@
+[
+  {
+    "start": 0.0,
+    "end": 30.0,
+    "text": "Atlantic Ocean me about yourself for simple language"
+  },
+  {
+    "start": 30.0,
+    "end": 60.0,
+    "text": "nearly as important as my qualifications for example right after I started my business I had the perfect opportunity to shine I was interviewing as an instructor for supply chain Institute and I knew I was the ideal candidate 20 years of experience for one of the world's largest consumer products companies"
+  },
+  {
+    "start": 60.0,
+    "end": 90.0,
+    "text": "I don't want to be any doubts about my qualifications I created in elevator pitch and included a complete list of my accomplishments when I heard tell me about yourself I was ready and I proudly explained everything that I could do when I finished the interviewer said instead of talking about yourself"
+  },
+  {
+    "start": 90.0,
+    "end": 120.0,
+    "text": "effective if you had explained what you can do for me my interview lasted 5 minutes she rejected me on the spot based off of 1 answer that was my wake up call I realise it doesn't matter how smart you are it doesn't matter if you are if you can capture someone's attention after that"
+  },
+  {
+    "start": 120.0,
+    "end": 150.0,
+    "text": "play laser focus on cracking the code and introducing myself I study the science of first Impressions I research viral headlines and what made them so irresistible and then I discover the secret of introducing myself perfectly in 20 words or less fast for about 6 months I'm having coffee"
+  },
+  {
+    "start": 150.0,
+    "end": 180.0,
+    "text": "I answer in one sentence and I have people with something to say but struggle to say it she means in inches three magic words tell me more 15 minutes later"
+  },
+  {
+    "start": 180.0,
+    "end": 210.0,
+    "text": "Blue Dart interview just 6 months before but this time I got the job even though I had way you are qualifications and the only thing different between success and failure between the door of opportunity opening or slamming shut in my face was my introduction you know"
+  },
+  {
+    "start": 210.0,
+    "end": 240.0,
+    "text": "I thought about all those times when I would hear no and my inner product would tell me that people didn't see me or hear me because I wasn't good enough for smart enough but that was wrong it wasn't me it was my introduction"
+  },
+  {
+    "start": 240.0,
+    "end": 270.0,
+    "text": "I'm gonna start with two secrets of getting people to say tell me more secret number one think Sound By not take it down just because what today's multi tasking attention deficit audiences it's been said you have a better chance of engaging with a gold fish production is design"
+  },
+  {
+    "start": 270.0,
+    "end": 300.0,
+    "text": "tell me more secret number 2 to remember what that interviewer told me don't talk about yourself instead explain what you can do for them I call the difference between in about me versus in about you introduction and about me introduction"
+  },
+  {
+    "start": 300.0,
+    "end": 330.0,
+    "text": "compare that you I have no authors get published faster can you hear the difference one describes me the other describes what I can do for you now that you know the secrets here are five ways to introduce yourself perfectly in 20 words or less straightforward about you introduction"
+  },
+  {
+    "start": 330.0,
+    "end": 360.0,
+    "text": "the formula is I have my target audience achieve a benefit they desire for example I have worry about explain why they are the ideal candidate to hire now here's a tip about your benefit a benefit and socialist news question how will my life be different"
+  },
+  {
+    "start": 360.0,
+    "end": 390.0,
+    "text": "promise a breakthrough the formula is the same as the benefit one but you can add the word without I hope my target audience achieve a benefit status without negative consequences of his friends in competitive market rapidly reach New audiences without increasing marketing spend"
+  },
+  {
+    "start": 390.0,
+    "end": 420.0,
+    "text": "so powerful because that's how you explain what makes you unique for the last three famous what to say if you don't want to focus on your career for example you are mission driven or urine pivot may be your student and you don't have a lot of work experience in this case you can use your passion your mission for your strength"
+  },
+  {
+    "start": 420.0,
+    "end": 450.0,
+    "text": "after with your passion about something I value to achieve something my target audience values I passed about helping people in need and creating our opportunities that change life next instead of your passion you can use your strength I am known for my strength to achieve something my target audience values"
+  },
+  {
+    "start": 450.0,
+    "end": 480.0,
+    "text": "I known for my critical thinking and turning information in the actionable insights last you can use your mission I am on a mission to achieve something my target audience values I am on a mission to bridge the Healthcare divide and make a lasting difference for vulnerable communities and that's how you use your passion"
+  },
+  {
+    "start": 480.0,
+    "end": 510.0,
+    "text": "your next step try them out don't be surprised if you find yourself using more than one that's because different audiences value different things so works for one May not work for another but that's ok you see there are multiple ways of getting people to say tell me more"
+  },
+  {
+    "start": 510.0,
+    "end": 540.0,
+    "text": "alcohols with the start I have doors been closed in your face do you struggle to be seen and heard does your inner critic tell you you are not good enough or smart enough for that children imposter and something is way above your favourite let me challenge"
+  },
+  {
+    "start": 540.0,
+    "end": 570.0,
+    "text": "what if what if that voice inside your head is wrong what if you are good enough and smart enough what is the best way to describe you is impressive not imposter and what is the only thing between you and being seen and recognised is your"
+  },
+  {
+    "start": 570.0,
+    "end": 584.04,
+    "text": "action in 20 words"
+  }
+]
